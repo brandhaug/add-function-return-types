@@ -44,6 +44,8 @@
 		"typecheck": "bun check",
 		"prepare": "git config core.hooksPath .githooks",
 		"test": "bun test --isolate --timeout 120000",
+		"test:changed": "bun test --isolate --timeout 120000 --changed",
+		"test:branch": "bun test --isolate --timeout 120000 --changed=origin/master",
 		"dead-code": "fallow dead-code --fail-on-regression",
 		"validate": "npm run lint && npm run typecheck && npm run test && npm run dead-code"
 	},
