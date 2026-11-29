@@ -31,6 +31,8 @@ npm run format       # oxfmt --write
 
 Tests: `bun:test`, `test/*.test.ts`. Files: `add-function-return-types` (core), `cache`, `cli` (arg parsing), `index` (prompt flow, uses `test/mocks/setup-clack.ts`), `stats`, `utils`, `verify`.
 
+After a change, run `npm run test:changed` (tests affected by uncommitted edits). Before opening a PR, run `npm run test:branch` (affected versus `origin/master`). Run the full `npm test` once before finishing; CI always runs the full suite.
+
 ## Anti-patterns
 
 - Do not add formatting to CI — enforcement is the pre-commit hook only: `.githooks/pre-commit` runs `bunx lint-staged`, which formats (oxfmt) and lints (oxlint `--type-aware --fix`) only staged files.
