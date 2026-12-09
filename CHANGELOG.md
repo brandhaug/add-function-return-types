@@ -1,5 +1,17 @@
 # Changelog
 
+## [6.0.11](https://github.com/brandhaug/add-function-return-types/compare/add-function-return-types-v6.0.10...add-function-return-types-v6.0.11) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** bump @types/node from 26.6.10 to 26.6.11 ([#129](https://github.com/brandhaug/add-function-return-types/issues/129)) ([12c5700](https://github.com/brandhaug/add-function-return-types/commit/12c5700eb436396d3c43bddbc8b2e95c9537753f))
+* **deps:** bump @types/node from 26.6.6 to 26.6.10 ([#127](https://github.com/brandhaug/add-function-return-types/issues/127)) ([0879173](https://github.com/brandhaug/add-function-return-types/commit/087917337aeaf36470ea4f4eae0f94fcadc78648))
+* **deps:** bump lint-staged from 17.6.1 to 17.6.2 ([#124](https://github.com/brandhaug/add-function-return-types/issues/124)) ([aa9a903](https://github.com/brandhaug/add-function-return-types/commit/aa9a903b8141da180bcd522e7478482fd018ae19))
+* **deps:** bump lint-staged from 17.6.2 to 17.6.3 ([#130](https://github.com/brandhaug/add-function-return-types/issues/130)) ([9417f06](https://github.com/brandhaug/add-function-return-types/commit/9417f06f5652626f13134d01c8af0bdfa3f42eb3))
+* **deps:** bump lint-staged from 17.6.3 to 17.7.0 ([#131](https://github.com/brandhaug/add-function-return-types/issues/131)) ([61a4bf7](https://github.com/brandhaug/add-function-return-types/commit/61a4bf7e29ad1ffe3c8272f2b7a1aac4cb07e7df))
+* **test:** run only affected tests with --changed ([#128](https://github.com/brandhaug/add-function-return-types/issues/128)) ([ec36d90](https://github.com/brandhaug/add-function-return-types/commit/ec36d9022a75bc8745dc947d7611d8c4dbd5d9db))
+
 ## [6.0.10](https://github.com/brandhaug/add-function-return-types/compare/add-function-return-types-v6.0.9...add-function-return-types-v6.0.10) (2026-11-24)
 
 
